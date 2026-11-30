@@ -3253,3 +3253,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796032855783,59240.1,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1796036455129,59665.0,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1796040053514,59357.0,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
+1796043650522,59572.2,,,,,,"ADX 17.4 is below 20.0 — market looks flat/choppy, sitting out."
