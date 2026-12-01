@@ -3273,3 +3273,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796104851294,60422.7,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1796108452011,60561.7,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1796112052266,60676.1,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
+1796115652442,60878.7,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
