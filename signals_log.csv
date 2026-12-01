@@ -3357,3 +3357,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796094048931,1688.86,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1796097648871,1705.24,,,,,,"ADX 18.1 is below 20.0 — market looks flat/choppy, sitting out."
 1796101258223,1699.26,,,,,,"ADX 19.6 is below 20.0 — market looks flat/choppy, sitting out."
+1796104850463,1697.07,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
