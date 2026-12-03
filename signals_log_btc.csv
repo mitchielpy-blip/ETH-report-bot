@@ -3319,3 +3319,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796270453123,59357.4,,,,,,"ADX 13.3 is below 20.0 — market looks flat/choppy, sitting out."
 1796274050845,58667.7,,,,,,"ADX 14.3 is below 20.0 — market looks flat/choppy, sitting out."
 1796277649410,56791.2,,,,,,"ADX 17.3 is below 20.0 — market looks flat/choppy, sitting out."
+1796281249092,56960.9,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
