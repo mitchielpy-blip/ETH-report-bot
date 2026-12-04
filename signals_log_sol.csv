@@ -3444,3 +3444,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796407249531,63.91,,,,,,"ADX 18.1 is below 20.0 — market looks flat/choppy, sitting out."
 1796410849904,62.44,,,,,,"ADX 19.8 is below 20.0 — market looks flat/choppy, sitting out."
 1796414447579,62.1,short,63.0125,64.96785714285716,60.07946428571428,1.4999999999999964,
+1796418049912,62.26,short,63.1995,65.21271428571428,60.17967857142857,1.5000000000000036,
