@@ -3362,3 +3362,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796425255407,45984.4,short,46924.1,48266.52857142857,44910.457142857136,1.5000000000000027,
 1796428858710,45463.2,short,46587.075,48192.610714285714,44178.771428571425,1.4999999999999978,
 1796432451341,43974.8,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
+1796436051189,43356.8,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
