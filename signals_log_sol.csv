@@ -3493,3 +3493,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796583649766,61.64,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1796587246026,61.93,,,,,,Long signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1796590848187,62.22,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
+1796594452384,61.49,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
