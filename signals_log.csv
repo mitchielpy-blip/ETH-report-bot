@@ -3499,3 +3499,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796605250478,1430.91,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1796608850556,1445.01,short,1450.4033333333334,1486.4569047619048,1350.26,2.777625887403015,
 1796612450437,1469.44,,,,,,Long signal just appeared this hour — waiting one more hour to confirm it's not noise.
+1796616044598,1467.6,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
