@@ -3470,3 +3470,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796814052093,48544.8,,,,,,"ADX 16.1 is below 20.0 — market looks flat/choppy, sitting out."
 1796817650057,48560.0,,,,,,"ADX 18.0 is below 20.0 — market looks flat/choppy, sitting out."
 1796821253950,49600.0,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
+1796824853097,49583.0,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
