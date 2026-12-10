@@ -3590,3 +3590,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1796932852602,59.27,,,,,,"Risk:reward is 0.81, below the 1.5 threshold — sitting out this hour."
 1796936455379,58.83,short,59.3075,60.33071428571428,57.77267857142857,1.5000000000000036,
 1796940050139,58.76,short,59.2335,60.24814285714285,57.711535714285716,1.5000000000000036,
+1796943651004,58.16,,,,,,"Risk:reward is 0.70, below the 1.5 threshold — sitting out this hour."
