@@ -3673,3 +3673,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797231649043,1482.96,,,,,,"ADX 11.3 is below 20.0 — market looks flat/choppy, sitting out."
 1797235247812,1485.79,,,,,,"ADX 11.8 is below 20.0 — market looks flat/choppy, sitting out."
 1797238849755,1471.6,,,,,,"ADX 11.4 is below 20.0 — market looks flat/choppy, sitting out."
+1797242448132,1461.25,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
