@@ -3715,3 +3715,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797382850628,1388.76,,,,,,"Risk:reward is 1.10, below the 1.5 threshold — sitting out this hour."
 1797386447292,1389.89,,,,,,"Risk:reward is 1.14, below the 1.5 threshold — sitting out this hour."
 1797390050959,1397.83,,,,,,"Risk:reward is 1.47, below the 1.5 threshold — sitting out this hour."
+1797393645325,1402.38,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
