@@ -3720,3 +3720,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797400849088,55.77,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1797404450966,55.3,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1797408049387,55.69,,,,,,"Risk:reward is 1.36, below the 1.5 threshold — sitting out this hour."
+1797411655234,55.46,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
