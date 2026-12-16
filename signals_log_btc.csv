@@ -3630,3 +3630,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797390052029,44819.0,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1797393646350,44804.5,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1797397246838,45037.4,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
+1797400849687,44734.7,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
