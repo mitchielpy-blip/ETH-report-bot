@@ -3773,3 +3773,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797591656332,55.39,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1797595266324,55.28,,,,,,"Risk:reward is 0.64, below the 1.5 threshold — sitting out this hour."
 1797598866866,55.16,,,,,,"Risk:reward is 0.52, below the 1.5 threshold — sitting out this hour."
+1797602458373,54.83,,,,,,"Risk:reward is 0.75, below the 1.5 threshold — sitting out this hour."
