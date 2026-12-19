@@ -3698,3 +3698,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797634857898,45697.8,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
 1797638461404,45717.8,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
 1797642052724,46238.4,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
+1797645671173,47005.2,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
