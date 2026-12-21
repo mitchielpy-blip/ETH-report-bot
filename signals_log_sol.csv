@@ -3841,3 +3841,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797836459836,59.18,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1797840065859,59.14,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1797843657257,57.87,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
+1797847258664,58.06,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
