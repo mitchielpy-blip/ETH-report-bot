@@ -3760,3 +3760,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797858062736,45039.7,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1797861654642,45138.7,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1797865254529,45047.8,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
+1797868873319,45166.0,short,45448.66,45852.46000000001,44842.96000000001,1.499999999999982,
