@@ -3791,3 +3791,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797969660673,45425.7,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1797973275921,47038.1,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1797976861778,48018.7,,,,,,"ADX 19.8 is below 20.0 — market looks flat/choppy, sitting out."
+1797980477949,48734.7,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
