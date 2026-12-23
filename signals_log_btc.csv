@@ -3793,3 +3793,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797976861778,48018.7,,,,,,"ADX 19.8 is below 20.0 — market looks flat/choppy, sitting out."
 1797980477949,48734.7,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
 1797984060045,48024.7,,,,,,4H trend is bearish — skipping long to avoid fighting the higher timeframe.
+1797987661545,47480.7,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
