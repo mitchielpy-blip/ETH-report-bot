@@ -3882,3 +3882,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1797984058962,1546.29,,,,,,Long signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1797987654266,1528.1,,,,,,"Risk:reward is 1.30, below the 1.5 threshold — sitting out this hour."
 1797991251277,1524.0,,,,,,"Risk:reward is 1.43, below the 1.5 threshold — sitting out this hour."
+1797994871996,1527.9,,,,,,"Risk:reward is 1.27, below the 1.5 threshold — sitting out this hour."
