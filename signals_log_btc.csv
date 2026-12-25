@@ -3851,3 +3851,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798185670721,49811.7,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1798189260106,50045.5,,,,,,"Risk:reward is 1.25, below the 1.5 threshold — sitting out this hour."
 1798192850828,50359.9,,,,,,"Risk:reward is 1.17, below the 1.5 threshold — sitting out this hour."
+1798196456497,50395.4,,,,,,"Risk:reward is 1.22, below the 1.5 threshold — sitting out this hour."
