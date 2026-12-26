@@ -3962,3 +3962,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798272056412,59.89,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1798275657793,60.01,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1798279253132,59.72,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
+1798282872066,60.16,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
