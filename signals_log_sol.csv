@@ -3970,3 +3970,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798300857496,60.0,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798304456279,60.09,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798308064380,60.04,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
+1798311653854,60.35,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
