@@ -3909,3 +3909,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798394458951,50160.7,,,,,,"ADX 20.0 is below 20.0 — market looks flat/choppy, sitting out."
 1798398077100,50177.5,long,49922.305,49557.74071428571,50469.15142857143,1.49999999999999,
 1798401672934,50175.6,long,49917.03,49547.64428571428,50471.10857142857,1.5,
+1798405258688,49746.2,,,,,,"Risk:reward is 1.45, below the 1.5 threshold — sitting out this hour."
