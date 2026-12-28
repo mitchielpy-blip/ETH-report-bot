@@ -3923,3 +3923,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798444855326,47980.8,,,,,,Asia session is filtered out for this instrument (SKIP_SESSIONS) — sitting out.
 1798448458765,48194.8,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798452059391,48308.1,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
+1798455661435,48177.6,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
