@@ -4023,3 +4023,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798491656976,59.22,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
 1798495261388,59.17,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798498875001,59.52,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
+1798502467635,60.07,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
