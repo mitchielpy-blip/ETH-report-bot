@@ -4053,3 +4053,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798599657088,1544.47,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798603254936,1538.26,,,,,,"ADX 19.2 is below 20.0 — market looks flat/choppy, sitting out."
 1798606853472,1542.92,,,,,,"ADX 18.2 is below 20.0 — market looks flat/choppy, sitting out."
+1798610457936,1574.39,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
