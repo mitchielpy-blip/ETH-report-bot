@@ -4058,3 +4058,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798617661005,60.02,,,,,,Signal isn't clear enough (score is in the neutral zone) — sitting out this hour.
 1798621261694,60.72,,,,,,"ADX 18.6 is below 20.0 — market looks flat/choppy, sitting out."
 1798624863919,60.19,,,,,,"Risk:reward is 0.54, below the 1.5 threshold — sitting out this hour."
+1798628467075,60.44,,,,,,"Risk:reward is 0.94, below the 1.5 threshold — sitting out this hour."
