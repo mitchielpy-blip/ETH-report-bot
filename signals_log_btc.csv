@@ -3980,3 +3980,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798650071715,48666.8,long,48375.455,47959.24785714286,49060.82,1.646692066107185,
 1798653670308,48394.0,long,48106.175,47694.99642857143,49028.26,2.2425414748545043,
 1798657261564,48306.5,,,,,,Short signal just appeared this hour — waiting one more hour to confirm it's not noise.
+1798660861357,48393.6,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
