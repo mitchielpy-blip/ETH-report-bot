@@ -4073,3 +4073,4 @@ logged_at_ts,price,direction,entry,stop,target,rr,reason
 1798671661801,59.83,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798675260344,60.38,,,,,,4H trend is bullish — skipping short to avoid fighting the higher timeframe.
 1798678868926,61.47,,,,,,Long signal just appeared this hour — waiting one more hour to confirm it's not noise.
+1798682458636,61.0,,,,,,"Risk:reward is 0.98, below the 1.5 threshold — sitting out this hour."
